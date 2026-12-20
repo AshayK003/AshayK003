@@ -70,7 +70,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_Source_PRs-41-00B4FF?style=flat-square&logo=github"/>
+  <img src="https://img.shields.io/badge/External_Merged_PRs-40-00B4FF?style=flat-square&logo=github"/>
 </p>
 
 <br/>
@@ -90,25 +90,32 @@
 ## 🤝 Open Source Contributions
 
 <p align="center">
-  <img src="https://img.shields.io/badge/PRs-41-2EA043?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Merged-20-success?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/External_Merged_PRs-40-2EA043?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Open_PRs-22-success?style=for-the-badge"/>
 </p>
 
-Contributions across **13 open-source projects** — bug fixes, feature additions, dependency cleanup, and CI improvements:
+**40 merged PRs across 9 external projects**, plus 22 currently open PRs — bug fixes, features, tests, documentation, dependency cleanup, and CI improvements.
 
-- [**MyFinances**](https://github.com/TreyWW/MyFinances) — **4 merged** ✅: dead code removal, BotoSchedule status field fix, RandomCode rename, month overflow fix, invoice dropdown overflow fix
-- [**Issue-Finder**](https://github.com/Vedant-code/Issue-Finder) — **6 merged** ✅: request timeout & rate-limit handling, token warning, test harness, CLI arguments, query dedup, query config
-- [**scrapit**](https://github.com/joaobenedetmachado/scrapit) — 5 open PRs: config refactor, async client sharing, helper extraction, data integrity fixes
-- [**bharatrag**](https://github.com/pradnyagundu/bharatrag) — **5 merged** ✅: input validation, CI cleanup, dependency reduction, CONTRIBUTING.md
-- [**cohors**](https://github.com/rushirb2001/cohors) — **5 merged** ✅: cache eviction, parallel search, git error types, allow-open gate, broken-pipe handling
-- [**loop-engineering**](https://github.com/cobusgreyling/loop-engineering) — 3 closed (unmerged): examples index, QUICKSTART section, starters table row
-- [**calibre-web**](https://github.com/janeczku/calibre-web) — 2 open PRs: mobile infinite scroll fix, User-Agent crash fix
-- [**cht-core**](https://github.com/medic/cht-core) — 1 open PR: TASK/TARGET/USER_SETTINGS constants to shared DOC_TYPES
-- [**good-first-issues**](https://github.com/yankeexe/good-first-issues) — 1 open PR: JSON/CSV output format flag
-- [**reactivesearch**](https://github.com/appbaseio/reactivesearch) — 1 open PR: ErrorBoundary null callback fix
-- [**falcon**](https://github.com/falconry/falcon) — 1 open PR: clarify headers param in redirect docs
-- [**good-first-issue**](https://github.com/DeepSourceCorp/good-first-issue) — 1 open PR: Add 3 repos to directory
-- [**music-recommender**](https://github.com/Arya-Adityasvg/music-recommender) — 1 open PR: fuzzy search, XSS fix, caching, tests
+### ✅ Merged
+
+- [**skillroute**](https://github.com/Tams2411/skillroute) — **13 merged**: scoring provenance and evidence handling, Gemini interview feedback, tracker/UI hardening, resilience and CI, roadmap/architecture docs
+- [**Issue-Finder**](https://github.com/Vedant-code/Issue-Finder) — **6 merged**: request timeout & rate-limit handling, token warning, test harness, CLI arguments, query dedup, query config
+- [**cohors**](https://github.com/rushirb2001/cohors) — **5 merged**: cache eviction, parallel search, git error types, allow-open gate, broken-pipe handling
+- [**bharatrag**](https://github.com/pradnyagundu/bharatrag) — **5 merged**: input validation & type hints, CI/dependency cleanup, edge-case handling, CONTRIBUTING.md, single-source versioning
+- [**MyFinances**](https://github.com/TreyWW/MyFinances) — **4 merged**: BotoSchedule status field fix, RandomCode rename, month-overflow fix, dead-code removal
+- [**bob**](https://github.com/Bndrwe/bob) — **3 merged**: compare-script defaults/errors/temp cleanup, benchmark prerequisites, duplicated-note merge
+- [**calibre-web**](https://github.com/janeczku/calibre-web) — **2 merged**: mobile infinite-scroll fix, missing User-Agent crash fix
+- [**reactivesearch**](https://github.com/appbaseio/reactivesearch) — **1 merged**: ErrorBoundary null-callback spam fix
+- [**falcon**](https://github.com/falconry/falcon) — **1 merged**: clarified `headers` parameter in redirect-exception docs
+
+### 🔨 Currently open
+
+- [**skillshield**](https://github.com/skillshield-hq/skillshield) — **7 open**: scan `--exclude`/`--no-recursive`/`--ext` options, SG-005 cloud credential names and bare AWS/Stripe/Slack formats, combining-mark and percent/entity decoding, case-insensitive tooling-folder skips, decoded obfuscation payloads
+- [**isort**](https://github.com/PyCQA/isort) — **2 open**: multi-line import trailing-statement finder (#2880), assignments dedupe preserving reassignments (#2869)
+- [**python-dotenv**](https://github.com/theskumar/python-dotenv) — **1 open**: Windows case-insensitive variable expansion (#793)
+- [**pluggy**](https://github.com/pytest-dev/pluggy) — **1 open**: runnable plugin-directory loading example (#258)
+- [**scrapit**](https://github.com/joaobenedetmachado/scrapit) — **5 open**: config refactor, async client sharing, helper extraction, data-integrity fixes
+- [**MyFinances**](https://github.com/TreyWW/MyFinances), [**good-first-issue**](https://github.com/DeepSourceCorp/good-first-issue), [**music-recommender**](https://github.com/Arya-Adityasvg/music-recommender), [**skillroute**](https://github.com/Tams2411/skillroute) — **6 further open PRs**
 
 <br/>
 
