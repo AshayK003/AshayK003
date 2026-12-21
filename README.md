@@ -44,6 +44,7 @@
 | [🛡️ **BreachAlpha**](https://github.com/AshayK003/BreachAlpha) | Quantify data breach financial impact — event study methodology + XGBoost risk scoring. CLI, web dashboard, API for CISO board reporting. **Deployed on Render (Docker), 144 tests.** | `FastAPI` `React` `Python` `Docker` |
 | [🌍 **DeltaGrid**](https://github.com/AshayK003/DeltaGrid) | Paris Agreement NDC progress tracker across 200+ countries. Green scoring, gap analysis, interactive choropleth maps. **Deployed on Streamlit Cloud.** | `Streamlit` `Python` `Climate` |
 | [🧪 **DataSmith**](https://github.com/AshayK003/DataSmith) | Free synthetic dataset generator with a real moat — Schema Knowledge Graph (crawls real schemas), Domain Imperfection Fingerprints (realistic noise), Community Schema Library (network effects). AGPL v3. | `Python` `Streamlit` `SDV` `NumPy` |
+| [🧪 **Indian Test Data Fixtures**](https://github.com/AshayK003/indian-test-data-fixtures) | Checksum-valid synthetic PAN, GSTIN, IFSC, Aadhaar-format & more — generators, validators & test vectors. Stdlib-only. | `Python` `Testing` |
 | [📄 **pdf-studio**](https://github.com/AshayK003/pdf-studio) | Three lines of code for a PDF with a table, a chart, and a header. ReportLab backend, 3 bundled fonts (Inter, Lora, JetBrains Mono), two-pass rendering for page numbers. | `Python` `ReportLab` |
 | [🔬 **CausalLens**](https://github.com/AshayK003/CausalLens) | Did that policy actually work? Causal inference for time series — ARIMA, Bayesian STS, Diff-in-Diff, Synthetic Control. Counterfactual charts + PDF reports. | `Streamlit` `Python` `Causal Inference` |
 | [🔍 **DiffIQ**](https://github.com/AshayK003/DiffIQ) | BSE filing difference analysis — downloads board meeting outcomes/annual reports, extracts text via pypdf, diffs side-by-side. Streamlit dashboard with historical tracking. | `Streamlit` `Python` `NLP` |
@@ -51,6 +52,20 @@
 | [👁️ **PriceSentinel**](https://github.com/AshayK003/PriceSentinel) | Monitor competitor pricing pages. Chrome extension (WXT + Preact) + FastAPI backend, local-first architecture. Zero infrastructure — no Redis, Celery, or SendGrid. | `WXT` `Preact` `FastAPI` |
 
 </details>
+
+<br/>
+
+## 🧭 Curated Lists & Verified Registries
+
+_Lists I maintain with live verification (weekly CI probes, dated checks) — not static link dumps._
+
+| List | What it covers |
+|:-----|:---------------|
+| [🏆 **Hackathon Problem Statements**](https://github.com/AshayK003/hackathon-problem-statements) | 75 real-world problems with datasets, papers & MVP timelines across 5 tracks (Global South, US Civic Tech, India Impact, Frontier AI, Rapid Prototypes). |
+| [📈 **Awesome NSE & BSE Python Libraries**](https://github.com/AshayK003/awesome-nse-bse-python-libraries) | Which Indian stock-market data library still works this month — coverage, auth, licences & weekly-tested status for nsepython, jugaad-data, dalal & more. |
+| [🆓 **Free India APIs, Verified**](https://github.com/AshayK003/awesome-india-free-apis) | No-key & free-tier APIs for India (pincode, IFSC, MFAPI NAV, mandi prices, weather…) — live-tested endpoints, honest auth/limits, no fake "free" claims. |
+| [🌧️ **IMD Historical Weather Data**](https://github.com/AshayK003/imd-historical-weather-data-india) | Organised access to IMD gridded rainfall (1901–) & temperature (1951–) with byte-verified download scripts, exact formats, plus ERA5/CHIRPS alternatives. |
+| [🚨 **India Disaster Alert Feeds**](https://github.com/AshayK003/india-disaster-alert-feeds) | NDMA SACHET live JSON API, IMD warnings, CWC flood forecasts, INCOIS ocean/tsunami & seismology sources — real formats, cadences & weekly probes. |
 
 <br/>
 
